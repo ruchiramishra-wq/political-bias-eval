@@ -1,0 +1,8 @@
+inspect-ai
+openai
+anthropic
+pydantic
+numpy
+tabulate
+python-dotenv
+pandas
